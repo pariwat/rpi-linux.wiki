@@ -16,5 +16,5 @@ git clone https://github.com/pariwat/rpi-linux.git
 
 3) Build kernel image
 ```
-make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- Image modules dtbs
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- Image.gz modules dtbs
 ```
